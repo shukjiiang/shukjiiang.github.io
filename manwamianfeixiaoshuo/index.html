@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>漫蛙免费小说_漫蛙免费小说在线阅读_漫蛙免费小说书单</title>
+<meta name="description" content="漫蛙免费小说是专注免费阅读的小说平台，提供漫蛙免费小说在线阅读、热门书单与更新提醒，覆盖玄幻都市悬疑题材，阅读简洁流畅。">
+<meta name="keywords" content="漫蛙免费小说,漫蛙免费小说在线阅读,漫蛙免费小说书单">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f8a70;
+  --brand-dark:#12604d;
+  --brand-light:#e6f5f0;
+  --accent:#f2a154;
+  --ink:#1c2b28;
+  --ink-soft:#4a5f5a;
+  --line:#d7e4e0;
+  --bg:#f7fbf9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,96,77,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,1vw + .6rem,1.05rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{color:var(--brand)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(247,251,249,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+.logo{font-size:1.25rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);display:flex;align-items:center;gap:.5rem}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800}
+.nav-toggle{
+  margin-left:auto;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.45rem .8rem;font-size:.9rem;cursor:pointer
+}
+.nav-toggle:hover{background:var(--brand-dark)}
+.nav{width:100%;display:none}
+.nav.open{display:block}
+.nav ul{list-style:none;margin:.5rem 0 0;padding:0;display:flex;flex-direction:column;gap:.2rem}
+.nav a{display:block;padding:.5rem .6rem;border-radius:8px;font-weight:600;color:var(--ink-soft)}
+.nav a:hover,.nav a.active{background:var(--brand-light);color:var(--brand-dark)}
+@media (min-width:820px){
+  .nav-toggle{display:none}
+  .nav{width:auto;display:block;margin-left:auto}
+  .nav ul{flex-direction:row;gap:.3rem;margin:0}
+  .nav a{padding:.4rem .7rem}
+}
+
+/* hero */
+.hero{
+  background:radial-gradient(1200px 420px at 78% 0%,#d9f0e8 0%,transparent 60%),
+             radial-gradient(900px 380px at 8% 20%,#fdeedd 0%,transparent 62%),
+             var(--bg);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2rem,5vw,3.6rem) 0;
+}
+.hero-grid{display:grid;gap:2rem;grid-template-columns:1fr}
+@media (min-width:900px){.hero-grid{grid-template-columns:1.05fr .95fr;align-items:center}}
+.badge{display:inline-block;background:var(--brand-light);color:var(--brand-dark);border:1px solid var(--line);border-radius:999px;padding:.2rem .8rem;font-size:.82rem;font-weight:700}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.7rem);line-height:1.28;margin:.8rem 0 .9rem;letter-spacing:.5px}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{color:var(--ink-soft);max-width:46rem;margin:0 0 1.3rem}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.25rem;border-radius:12px;font-weight:700;border:1px solid transparent;cursor:pointer;transition:transform .16s ease,box-shadow .16s ease,background .16s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px)}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 18px 40px rgba(18,96,77,.18);
+  border:1px solid var(--line);background:#fff
+}
+.hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-stats{display:flex;gap:1.5rem;margin-top:1.4rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.3rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.82rem;color:var(--ink-soft)}
+
+/* sections */
+section{padding:clamp(2.2rem,5vw,3.4rem) 0}
+.section-title{margin:0 0 .4rem;font-size:clamp(1.3rem,2.2vw,1.75rem)}
+.section-sub{color:var(--ink-soft);margin:0 0 1.6rem;max-width:52rem}
+.card-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bfe0d6}
+.card h3{margin:.2rem 0 .5rem;font-size:1.05rem}
+.card p{margin:0;color:var(--ink-soft);font-size:.94rem}
+.tag{display:inline-block;font-size:.74rem;background:var(--brand-light);color:var(--brand-dark);border-radius:6px;padding:.12rem .5rem;margin-right:.35rem;font-weight:700}
+
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem}
+.search-box{flex:1 1 220px;display:flex;gap:.5rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:.35rem .5rem}
+.search-box input{flex:1;border:0;outline:0;background:transparent;font:inherit;color:var(--ink);padding:.4rem .3rem}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:8px;padding:.4rem .9rem;cursor:pointer;font-weight:700}
+.search-box button:hover{background:var(--brand-dark)}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:.32rem .85rem;cursor:pointer;font-size:.88rem;color:var(--ink-soft);font-weight:600}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.no-result{display:none;color:var(--ink-soft);background:#fff;border:1px dashed var(--line);border-radius:12px;padding:1rem;margin-top:.6rem}
+.no-result.show{display:block}
+
+/* book cards */
+.book-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.book{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s}
+.book:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.book img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.book-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.book-body h3{margin:0;font-size:1.02rem}
+.book-body p{margin:0;color:var(--ink-soft);font-size:.9rem;flex:1}
+.meta{font-size:.78rem;color:var(--brand-dark);font-weight:700}
+.actions{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.act{background:var(--brand-light);border:1px solid var(--line);border-radius:999px;padding:.28rem .75rem;font-size:.84rem;cursor:pointer;color:var(--brand-dark);font-weight:700}
+.act:hover{border-color:var(--brand)}
+.act.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+.act.liked{background:#e5544b;border-color:#e5544b;color:#fff}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font:inherit;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem}
+.faq-q:hover{background:var(--brand-light)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+.faq-item.open .faq-q{color:var(--brand-dark)}
+
+/* about / editor */
+.about-grid{display:grid;gap:1.6rem;grid-template-columns:1fr}
+@media (min-width:880px){.about-grid{grid-template-columns:1.1fr .9fr;align-items:start}}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.avatar{width:56px;height:56px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-weight:800}
+.editor-pop{display:none;margin-top:.8rem;background:var(--brand-light);border-radius:10px;padding:.8rem;font-size:.9rem;color:var(--brand-dark)}
+.editor-pop.show{display:block}
+
+/* footer */
+footer{background:#123b31;color:#d6ece5;padding:2.2rem 0 1.4rem;margin-top:1rem}
+footer a{color:#bfe6da}
+footer a:hover{color:#fff}
+.foot-grid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.foot-grid h4{margin:0 0 .6rem;color:#fff;font-size:1rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.foot-grid li{margin-bottom:.35rem}
+.copyright{border-top:1px solid rgba(255,255,255,.15);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;text-align:center;color:#a9cdc3}
+
+/* toast & toTop */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#123b31;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:99
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);display:none;z-index:60
+}
+#toTop.show{display:block}
+#toTop:hover{background:var(--brand-dark)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <div class="logo"><span class="logo-mark">漫</span>漫蛙免费小说</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#features">阅读特色</a></li>
+        <li><a href="#books">热门书单</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">免费 · 清爽 · 每日更新</span>
+        <h1>漫蛙免费小说，让好故事<span>随手可读</span></h1>
+        <p class="lead">漫蛙免费小说面向热爱阅读的你，聚合玄幻、都市、悬疑、治愈与成长等题材。打开漫蛙免费小说即可开始免费小说在线阅读，按兴趣浏览书单、加入收藏，并随时查看更新提醒，减少等待与跳转，把注意力留给情节本身。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#books">浏览热门书单</a>
+          <a class="btn btn-ghost" href="#guide">查看阅读指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,600+</strong><span>在架作品</span></div>
+          <div><strong>3,800+</strong><span>主题书单</span></div>
+          <div><strong>每日</strong><span>更新推送</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1200&q=70" alt="读者在舒适的书房中浏览漫蛙免费小说的书单页面" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <h2 class="section-title">漫蛙免费小说的阅读特色</h2>
+      <p class="section-sub">我们把「免费、干净、好找」作为漫蛙免费小说的基础体验，去掉多余干扰，让阅读、查找与收藏形成顺畅的一条线。</p>
+      <div class="card-grid">
+        <article class="card">
+          <span class="tag">免费</span>
+          <h3>免费小说在线阅读</h3>
+          <p>漫蛙免费小说的核心栏目持续整理可免费阅读的作品，章节页结构清晰，翻页流畅，减少弹窗打断，适合通勤与睡前的短时阅读场景。</p>
+        </article>
+        <article class="card">
+          <span class="tag">书单</span>
+          <h3>主题书单按兴趣找书</h3>
+          <p>我们编写了多组漫蛙免费小说书单，涵盖热血升级、城市日常、悬疑反转与治愈成长，读者可以依照自身心情快速定位想看的方向。</p>
+        </article>
+        <article class="card">
+          <span class="tag">更新</span>
+          <h3>更新提醒更省心</h3>
+          <p>收藏后在书单面板查看近期更新标记，避免反复刷新；漫蛙免费小说的更新提醒只保留必要信息，帮助读者把时间用在阅读上。</p>
+        </article>
+        <article class="card">
+          <span class="tag">舒适</span>
+          <h3>专注阅读的排版</h3>
+          <p>正文宽度、行距与字重经过多轮调整，夜间与白天均有合适的阅读节奏，长时间阅读不易疲劳，这是漫蛙免费小说体验设计的重要部分。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="books">
+    <div class="wrap">
+      <h2 class="section-title">本期漫蛙免费小说书单</h2>
+      <p class="section-sub">用标签筛选题材，或用搜索框查找你记得的片段。所有条目均为漫蛙免费小说书单中的展示条目，支持收藏与点赞记录你的偏好。</p>
+
+      <div class="toolbar">
+        <div class="search-box" role="search">
+          <input type="search" id="searchInput" placeholder="搜索书名、题材或关键词，例如：悬疑" aria-label="搜索书单条目">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" id="chips" role="group" aria-label="题材筛选">
+          <button class="chip on" data-tag="all">全部</button>
+          <button class="chip" data-tag="玄幻">玄幻</button>
+          <button class="chip" data-tag="都市">都市</button>
+          <button class="chip" data-tag="悬疑">悬疑</button>
+          <button class="chip" data-tag="治愈">治愈</button>
+        </div>
+      </div>
+
+      <div class="book-grid" id="bookGrid">
+        <article class="book" data-tag="玄幻" data-keywords="星海行者 玄幻 升级 冒险">
+          <img src="https://images.unsplash.com/photo-1532012197267-da84d127e765?auto=format&fit=crop&w=800&q=70" alt="漫蛙免费小说玄幻书单《星海行者》封面配图" loading="lazy">
+          <div class="book-body">
+            <span class="meta">玄幻 · 连载中</span>
+            <h3>星海行者</h3>
+            <p>少年以旧星图为引，踏入高维航道。节奏明快，升级脉络清晰，适合喜欢长线冒险的读者。</p>
+            <div class="actions">
+              <button class="act like" type="button">赞 <span class="n">128</span></button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tag="都市" data-keywords="我的深夜书店 都市 治愈 日常">
+          <img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=800&q=70" alt="漫蛙免费小说都市书单《我的深夜书店》书店场景配图" loading="lazy">
+          <div class="book-body">
+            <span class="meta">都市 · 连载中</span>
+            <h3>我的深夜书店</h3>
+            <p>一间只开在夜晚的小书店，接待形形色色的客人。情绪细腻，适合下班后的慢读。</p>
+            <div class="actions">
+              <button class="act like" type="button">赞 <span class="n">96</span></button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tag="悬疑" data-keywords="雾城回声 悬疑 推理 反转">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="漫蛙免费小说悬疑书单《雾城回声》雾中城市配图" loading="lazy">
+          <div class="book-body">
+            <span class="meta">悬疑 · 已完结</span>
+            <h3>雾城回声</h3>
+            <p>一系列重复出现的目击记录，指向同一条被遗忘的街道。线索铺设扎实，结尾反转有力。</p>
+            <div class="actions">
+              <button class="act like" type="button">赞 <span class="n">151</span></button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tag="治愈" data-keywords="山间来信 治愈 成长 温暖">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="漫蛙免费小说治愈书单《山间来信》山林小径配图" loading="lazy">
+          <div class="book-body">
+            <span class="meta">治愈 · 连载中</span>
+            <h3>山间来信</h3>
+            <p>坚持通信的两个人，用一封信修复彼此的生活。文字温柔，适合情绪低落时翻一翻。</p>
+            <div class="actions">
+              <button class="act like" type="button">赞 <span class="n">73</span></button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tag="玄幻" data-keywords="云上铸剑 玄幻 热血 历练">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" alt="漫蛙免费小说玄幻书单《云上铸剑》云海山峦配图" loading="lazy">
+          <div class="book-body">
+            <span class="meta">玄幻 · 连载中</span>
+            <h3>云上铸剑</h3>
+            <p>无名铸剑师带着一把残剑上山，只为验证一个流传多年的说法。热血与匠心并行。</p>
+            <div class="actions">
+              <button class="act like" type="button">赞 <span class="n">114</span></button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" data-tag="都市" data-keywords="第七个清晨 都市 职场 成长">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" alt="漫蛙免费小说都市书单《第七个清晨》桌面读书场景配图" loading="lazy">
+          <div class="book-body">
+            <span class="meta">都市 · 已完结</span>
+            <h3>第七个清晨</h3>
+            <p>普通上班族的一个周内小目标，延伸到整段人生规划。细节真实，读来有共鸣。</p>
+            <div class="actions">
+              <button class="act like" type="button">赞 <span class="n">88</span></button>
+              <button class="act save" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">未找到匹配的漫蛙免费小说书单条目，请尝试其他关键词或切换题材标签。</p>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <h2 class="section-title">漫蛙免费小说阅读指南</h2>
+      <p class="section-sub">初次使用漫蛙免费小说，可以从这张阅读路线开始：先定方向，再定节奏，最后把喜欢的书固定下来。</p>
+      <div class="card-grid">
+        <article class="card">
+          <h3>第一步：用书单定方向</h3>
+          <p>先浏览漫蛙免费小说书单，看题材、篇幅与更新状态三列信息。玄幻与热血适合追求畅快的读者，都市与治愈适合碎片时间阅读，悬疑更适合预留一个完整夜晚。</p>
+        </article>
+        <article class="card">
+          <h3>第二步：把节奏交给自己</h3>
+          <p>免费小说在线阅读不要求追赶进度，可按每日一到两章的节奏推进。漫蛙免费小说提供章节定位，想回看伏笔时无需从头查找。</p>
+        </article>
+        <article class="card">
+          <h3>第三步：收藏与提醒</h3>
+          <p>遇到喜欢的作品点亮收藏，书单面板会保留记录；点赞可以让同类题材更容易被看到，帮助其他读者发现值得读的漫蛙免费小说作品。</p>
+        </article>
+        <article class="card">
+          <h3>第四步：换题材复读</h3>
+          <p>一本书读完不妨切换题材，让阅读感受保持新鲜。漫蛙免费小说书单按题材做了交叉推荐，可以顺着一本作品通往邻近的方向。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <h2 class="section-title">常见问题</h2>
+      <p class="section-sub">关于漫蛙免费小说与免费小说在线阅读的常见疑问，整理如下。</p>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">漫蛙免费小说需要注册才能阅读吗？<span>+</span></button>
+          <div class="faq-a">浏览目录与阅读作品无需注册。若希望保留收藏与点赞记录，可以在设备本地保存偏好，下次打开漫蛙免费小说时继续使用。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何快速找到想看的题材？<span>+</span></button>
+          <div class="faq-a">在书单区域使用题材标签筛选，或直接在搜索框输入关键词。漫蛙免费小说书单支持按书名、题材与描述文字检索，输入即过滤。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">收藏和点赞会有什么变化？<span>+</span></button>
+          <div class="faq-a">点赞后按钮变色并显示最新数量，再次点击可取消；收藏按钮点亮后会保留高亮状态，方便区分已经关注过的漫蛙免费小说条目。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">移动端阅读体验如何？<span>+</span></button>
+          <div class="faq-a">页面按屏幕宽度自适应排版，字号、行距与卡片间距随视口调整，横屏与竖屏都能正常阅读，导航在小屏下可折叠收起。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">内容多久更新一次？<span>+</span></button>
+          <div class="faq-a">书单与推荐条目按周整理，连载作品的更新标记按日刷新。漫蛙免费小说会持续补充新的题材组合，读者可在收藏区域查看变化。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <h2 class="section-title">关于漫蛙免费小说</h2>
+      <div class="about-grid">
+        <div class="panel">
+          <h3 style="margin-top:0">我们关注什么样的阅读</h3>
+          <p>漫蛙免费小说从「降低找书成本」出发，把作品信息、题材标签与更新状态放在同一屏内，读者不必在多个页面之间来回确认。对免费小说在线阅读来说，清晰的信息结构本身就是一种体验。</p>
+          <p>书单不是简单罗列，而是把情绪与时长一起考虑：晚上只有二十分钟，就推荐节奏轻、段落短的都市与治愈；周末有整段时间，则让悬疑与玄幻展开完整线索。漫蛙免费小说希望每一份书单都能回答「现在读什么」这个问题。</p>
+          <p>我们也重视阅读中的细节：正文对比度、卡片悬停反馈、移动端折叠导航、键盘可操作的按钮状态，都会影响长时间停留的舒适度。这些工作看不见，却决定了漫蛙免费小说是否值得反复打开。</p>
+        </div>
+        <aside class="panel">
+          <div style="display:flex;gap:.9rem;align-items:center">
+            <div class="avatar" aria-hidden="true">蛙</div>
+            <div>
+              <strong>书单编辑组</strong>
+              <div style="font-size:.85rem;color:var(--ink-soft)">漫蛙免费小说内容整理</div>
+            </div>
+          </div>
+          <p style="font-size:.93rem;color:var(--ink-soft)">编辑组负责题材分类、条目描述与更新标记维护，确保每份漫蛙免费小说书单的说明与实际内容相符。</p>
+          <button class="btn btn-ghost" type="button" id="editorBtn">查看编辑说明</button>
+          <div class="editor-pop" id="editorPop">编辑说明：书单描述侧重阅读感受与适用场景，不夸大作品；更新状态以最近一次整理时间为准；收到读者反馈后会在下一次整理时复核条目信息。</div>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>漫蛙免费小说</h4>
+        <p style="font-size:.9rem;color:#bfe6da;margin:0">专注免费小说在线阅读的整理与推荐，提供清晰书单、更新提醒与舒适的阅读排版。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#features">阅读特色</a></li>
+          <li><a href="#books">热门书单</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门题材</h4>
+        <ul>
+          <li><a href="#books">玄幻</a></li>
+          <li><a href="#books">都市</a></li>
+          <li><a href="#books">悬疑</a></li>
+          <li><a href="#books">治愈</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>阅读提示</h4>
+        <ul>
+          <li><a href="#guide">如何选择书单</a></li>
+          <li><a href="#faq">收藏与点赞说明</a></li>
+          <li><a href="#about">编辑整理原则</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 漫蛙免费小说 · 免费小说在线阅读与书单整理</p>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"漫蛙免费小说",
+  "url":"https://www.manwa-free-novel.example.com/",
+  "description":"漫蛙免费小说提供免费小说在线阅读与主题书单，覆盖玄幻、都市、悬疑、治愈等题材。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.manwa-free-novel.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'收起':'菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<820){mainNav.classList.remove('open');navToggle.textContent='菜单';navToggle.setAttribute('aria-expanded','false');}
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var grid=document.getElementById('bookGrid');
+  var books=Array.prototype.slice.call(grid.children);
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var noResult=document.getElementById('noResult');
+  var chips=document.getElementById('chips');
+  var currentTag='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    books.forEach(function(b){
+      var tag=b.getAttribute('data-tag');
+      var kw=(b.getAttribute('data-keywords')+' '+b.textContent).toLowerCase();
+      var matchTag=(currentTag==='all'||tag===currentTag);
+      var matchQ=(!q||kw.indexOf(q)>-1);
+      var ok=matchTag&&matchQ;
+      b.style.display=ok?'':'none';
+      if(ok)visible++;
+    });
+    noResult.classList.toggle('show',visible===0);
+  }
+  chips.addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn)return;
+    chips.querySelectorAll('.chip').forEach(function(c){c.classList.remove('on');});
+    btn.classList.add('on');
+    currentTag=btn.getAttribute('data-tag');
+    applyFilter();
+  });
+  searchBtn.addEventListener('click',applyFilter);
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  /* 点赞 & 收藏 */
+  grid.addEventListener('click',function(e){
+    var like=e.target.closest('.like');
+    if(like){
+      var n=like.querySelector('.n');
+      var num=parseInt(n.textContent,10);
+      if(like.classList.toggle('liked')){n.textContent=num+1;like.firstChild.textContent='已赞 ';}
+      else{n.textContent=num;like.firstChild.textContent='赞 ';}
+      return;
+    }
+    var save=e.target.closest('.save');
+    if(save){
+      var on=save.classList.toggle('saved');
+      save.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏，稍后可在书单中回看':'已取消收藏');
+    }
+  });
+
+  /* FAQ 折叠 */
+  document.getElementById('faqList').addEventListener('click',function(e){
+    var btn=e.target.closest('.faq-q');
+    if(!btn)return;
+    var item=btn.parentElement;
+    var open=item.classList.toggle('open');
+    btn.querySelector('span').textContent=open?'−':'+';
+  });
+
+  /* 编辑说明弹窗 */
+  var editorBtn=document.getElementById('editorBtn');
+  var editorPop=document.getElementById('editorPop');
+  editorBtn.addEventListener('click',function(){
+    var show=editorPop.classList.toggle('show');
+    editorBtn.textContent=show?'收起编辑说明':'查看编辑说明';
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+    var links=document.querySelectorAll('.nav a');
+    var pos=window.scrollY+120;
+    var current='home';
+    document.querySelectorAll('main section[id]').forEach(function(s){
+      if(s.offsetTop<=pos)current=s.id;
+    });
+    links.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
